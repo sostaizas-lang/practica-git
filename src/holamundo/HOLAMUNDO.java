@@ -17,13 +17,13 @@ public class HOLAMUNDO {
 
         a1.mostrarInformacion();
 
-        Estudiante a2 = new Estudiante();
-        a2.nombre = "Sofia";
-        a2.apellido = "Ostaiza";
-        a2.cedula = "22222";
-        a2.carrera = "Tecnologías de la información";
+        Estudiante yo = new Estudiante();
+        yo.nombre = "Sofia Gabriela";
+        yo.apellido = "Ostaiza Sanchez";
+        yo.cedula = "926589433";
+        yo.carrera = "Tecnologías de la información";
 
-        a2.mostrarInformacion();
+        yo.mostrarInformacion();
 
         Estudiante a3 = new Estudiante();
         a3.nombre = "Gabriela";
